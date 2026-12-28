@@ -1,0 +1,1084 @@
+{
+  "metrics": {
+    "pages": 30,
+    "pages_per_minute": 14.800303327773223,
+    "mean_seconds": 4.053970967433361,
+    "exact_by_field": {
+      "Ward": 1.0,
+      "Area": 1.0,
+      "Date": 1.0,
+      "From": 1.0,
+      "Until": 1.0,
+      "Collection point": 1.0
+    },
+    "USD_per_1000_pages": 0.0
+  },
+  "records": [
+    {
+      "index": 0,
+      "expected": {
+        "Ward": "1",
+        "Area": "Nagar Block 4",
+        "Date": "2027-01-01",
+        "From": "06:00",
+        "Until": "09:30",
+        "Collection point": "School gate 1"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "1",
+          "Area": "Nagar Block 4",
+          "Date": "2027-01-01",
+          "From": "06:00",
+          "Until": "09:30",
+          "Collection point": "School gate 1"
+        },
+        "summary": "Nagar Block 4, ward 1. Water supply interruption on 2027-01-01, from 06:00 to 09:30. Collect water at School gate 1.",
+        "raw": "Ward: 1\nArea: Nagar Block 4\nDate: 2027-01-01\nFrom: 06:00\nUntil: 09:30\nCollection point: School gate 1"
+      },
+      "seconds": 4.2900789790001,
+      "initial_reading": {
+        "fields": {
+          "Ward": "1, Area: Nagar Block 4, Date: 2027-01-01, From: 06:00, Until: 09:30, Collection point: School gate 1",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 1,
+      "expected": {
+        "Ward": "2",
+        "Area": "Colony Block 5",
+        "Date": "2027-01-02",
+        "From": "07:00",
+        "Until": "10:30",
+        "Collection point": "School gate 2"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "2",
+          "Area": "Colony Block 5",
+          "Date": "2027-01-02",
+          "From": "07:00",
+          "Until": "10:30",
+          "Collection point": "School gate 2"
+        },
+        "summary": "Colony Block 5, ward 2. Water supply interruption on 2027-01-02, from 07:00 to 10:30. Collect water at School gate 2.",
+        "raw": "Ward: 2\nArea: Colony Block 5\nDate: 2027-01-02\nFrom: 07:00\nUntil: 10:30\nCollection point: School gate 2"
+      },
+      "seconds": 3.9375717360003364,
+      "initial_reading": {
+        "fields": {
+          "Ward": "2, Area: Colony Block 5, Date: 2027-01-02, From: 07:00, Until: 10:30, Collection point: School gate 2",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 2,
+      "expected": {
+        "Ward": "3",
+        "Area": "Park Block 6",
+        "Date": "2027-01-03",
+        "From": "08:00",
+        "Until": "11:30",
+        "Collection point": "School gate 3"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "3",
+          "Area": "Park Block 6",
+          "Date": "2027-01-03",
+          "From": "08:00",
+          "Until": "11:30",
+          "Collection point": "School gate 3"
+        },
+        "summary": "Park Block 6, ward 3. Water supply interruption on 2027-01-03, from 08:00 to 11:30. Collect water at School gate 3.",
+        "raw": "Ward: 3\nArea: Park Block 6\nDate: 2027-01-03\nFrom: 08:00\nUntil: 11:30\nCollection point: School gate 3"
+      },
+      "seconds": 3.870422210000015,
+      "initial_reading": {
+        "fields": {
+          "Ward": "3, Area: Park Block 6, Date: 2027-01-03, From: 08:00, Until: 11:30, Collection point: School gate 3",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 3,
+      "expected": {
+        "Ward": "4",
+        "Area": "Nagar Block 7",
+        "Date": "2027-01-04",
+        "From": "09:00",
+        "Until": "12:30",
+        "Collection point": "School gate 4"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "4",
+          "Area": "Nagar Block 7",
+          "Date": "2027-01-04",
+          "From": "09:00",
+          "Until": "12:30",
+          "Collection point": "School gate 4"
+        },
+        "summary": "Nagar Block 7, ward 4. Water supply interruption on 2027-01-04, from 09:00 to 12:30. Collect water at School gate 4.",
+        "raw": "Ward: 4\nArea: Nagar Block 7\nDate: 2027-01-04\nFrom: 09:00\nUntil: 12:30\nCollection point: School gate 4"
+      },
+      "seconds": 4.0179629080003,
+      "initial_reading": {
+        "fields": {
+          "Ward": "4, Area: Nagar Block 7, Date: 2027-01-04, From: 09:00, Until: 12:30, Collection point: School gate 4",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 4,
+      "expected": {
+        "Ward": "5",
+        "Area": "Colony Block 8",
+        "Date": "2027-01-05",
+        "From": "10:00",
+        "Until": "13:30",
+        "Collection point": "School gate 5"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "5",
+          "Area": "Colony Block 8",
+          "Date": "2027-01-05",
+          "From": "10:00",
+          "Until": "13:30",
+          "Collection point": "School gate 5"
+        },
+        "summary": "Colony Block 8, ward 5. Water supply interruption on 2027-01-05, from 10:00 to 13:30. Collect water at School gate 5.",
+        "raw": "Ward: 5\nArea: Colony Block 8\nDate: 2027-01-05\nFrom: 10:00\nUntil: 13:30\nCollection point: School gate 5"
+      },
+      "seconds": 4.339128875999904,
+      "initial_reading": {
+        "fields": {
+          "Ward": "5, Area: Colony Block 8, Date: 2027-01-05, From: 10:00, Until: 13:30, Collection point: School gate 5",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 5,
+      "expected": {
+        "Ward": "6",
+        "Area": "Park Block 9",
+        "Date": "2027-01-06",
+        "From": "11:00",
+        "Until": "14:30",
+        "Collection point": "School gate 6"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "6",
+          "Area": "Park Block 9",
+          "Date": "2027-01-06",
+          "From": "11:00",
+          "Until": "14:30",
+          "Collection point": "School gate 6"
+        },
+        "summary": "Park Block 9, ward 6. Water supply interruption on 2027-01-06, from 11:00 to 14:30. Collect water at School gate 6.",
+        "raw": "Ward: 6\nArea: Park Block 9\nDate: 2027-01-06\nFrom: 11:00\nUntil: 14:30\nCollection point: School gate 6"
+      },
+      "seconds": 3.9225273200004267,
+      "initial_reading": {
+        "fields": {
+          "Ward": "6, Area: Park Block 9, Date: 2027-01-06, From: 11:00, Until: 14:30, Collection point: School gate 6",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 6,
+      "expected": {
+        "Ward": "7",
+        "Area": "Nagar Block 10",
+        "Date": "2027-01-07",
+        "From": "12:00",
+        "Until": "15:30",
+        "Collection point": "School gate 1"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "7",
+          "Area": "Nagar Block 10",
+          "Date": "2027-01-07",
+          "From": "12:00",
+          "Until": "15:30",
+          "Collection point": "School gate 1"
+        },
+        "summary": "Nagar Block 10, ward 7. Water supply interruption on 2027-01-07, from 12:00 to 15:30. Collect water at School gate 1.",
+        "raw": "Ward: 7\nArea: Nagar Block 10\nDate: 2027-01-07\nFrom: 12:00\nUntil: 15:30\nCollection point: School gate 1"
+      },
+      "seconds": 3.9167760129998896,
+      "initial_reading": {
+        "fields": {
+          "Ward": "7, Area: Nagar Block 10, Date: 2027-01-07, From: 12:00, Until: 15:30, Collection point: School gate 1",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 7,
+      "expected": {
+        "Ward": "8",
+        "Area": "Colony Block 11",
+        "Date": "2027-01-08",
+        "From": "13:00",
+        "Until": "16:30",
+        "Collection point": "School gate 2"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "8",
+          "Area": "Colony Block 11",
+          "Date": "2027-01-08",
+          "From": "13:00",
+          "Until": "16:30",
+          "Collection point": "School gate 2"
+        },
+        "summary": "Colony Block 11, ward 8. Water supply interruption on 2027-01-08, from 13:00 to 16:30. Collect water at School gate 2.",
+        "raw": "Ward: 8\nArea: Colony Block 11\nDate: 2027-01-08\nFrom: 13:00\nUntil: 16:30\nCollection point: School gate 2"
+      },
+      "seconds": 4.4240122829996835,
+      "initial_reading": {
+        "fields": {
+          "Ward": "8, Area: Colony Block 11, Date: 2027-01-08, From: 13:00, Until: 16:30, Collection point: School gate 2",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 8,
+      "expected": {
+        "Ward": "9",
+        "Area": "Park Block 12",
+        "Date": "2027-01-09",
+        "From": "06:00",
+        "Until": "09:30",
+        "Collection point": "School gate 3"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "9",
+          "Area": "Park Block 12",
+          "Date": "2027-01-09",
+          "From": "06:00",
+          "Until": "09:30",
+          "Collection point": "School gate 3"
+        },
+        "summary": "Park Block 12, ward 9. Water supply interruption on 2027-01-09, from 06:00 to 09:30. Collect water at School gate 3.",
+        "raw": "Ward: 9\nArea: Park Block 12\nDate: 2027-01-09\nFrom: 06:00\nUntil: 09:30\nCollection point: School gate 3"
+      },
+      "seconds": 3.8683729049998874,
+      "initial_reading": {
+        "fields": {
+          "Ward": "9, Area: Park Block 12, Date: 2027-01-09, From: 06:00, Until: 09:30, Collection point: School gate 3",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 9,
+      "expected": {
+        "Ward": "10",
+        "Area": "Nagar Block 13",
+        "Date": "2027-01-10",
+        "From": "07:00",
+        "Until": "10:30",
+        "Collection point": "School gate 4"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "10",
+          "Area": "Nagar Block 13",
+          "Date": "2027-01-10",
+          "From": "07:00",
+          "Until": "10:30",
+          "Collection point": "School gate 4"
+        },
+        "summary": "Nagar Block 13, ward 10. Water supply interruption on 2027-01-10, from 07:00 to 10:30. Collect water at School gate 4.",
+        "raw": "Ward: 10\nArea: Nagar Block 13\nDate: 2027-01-10\nFrom: 07:00\nUntil: 10:30\nCollection point: School gate 4"
+      },
+      "seconds": 3.8510019069999544,
+      "initial_reading": {
+        "fields": {
+          "Ward": "10, Area: Nagar Block 13, Date: 2027-01-10, From: 07:00, Until: 10:30, Collection point: School gate 4",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 10,
+      "expected": {
+        "Ward": "11",
+        "Area": "Colony Block 14",
+        "Date": "2027-01-11",
+        "From": "08:00",
+        "Until": "11:30",
+        "Collection point": "School gate 5"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "11",
+          "Area": "Colony Block 14",
+          "Date": "2027-01-11",
+          "From": "08:00",
+          "Until": "11:30",
+          "Collection point": "School gate 5"
+        },
+        "summary": "Colony Block 14, ward 11. Water supply interruption on 2027-01-11, from 08:00 to 11:30. Collect water at School gate 5.",
+        "raw": "Ward: 11\nArea: Colony Block 14\nDate: 2027-01-11\nFrom: 08:00\nUntil: 11:30\nCollection point: School gate 5"
+      },
+      "seconds": 4.567577183999674,
+      "initial_reading": {
+        "fields": {
+          "Ward": "11, Area: Colony Block 14, Date: 2027-01-11, From: 08:00, Until: 11:30, Collection point: School gate 5",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 11,
+      "expected": {
+        "Ward": "12",
+        "Area": "Park Block 15",
+        "Date": "2027-01-12",
+        "From": "09:00",
+        "Until": "12:30",
+        "Collection point": "School gate 6"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "12",
+          "Area": "Park Block 15",
+          "Date": "2027-01-12",
+          "From": "09:00",
+          "Until": "12:30",
+          "Collection point": "School gate 6"
+        },
+        "summary": "Park Block 15, ward 12. Water supply interruption on 2027-01-12, from 09:00 to 12:30. Collect water at School gate 6.",
+        "raw": "Ward: 12\nArea: Park Block 15\nDate: 2027-01-12\nFrom: 09:00\nUntil: 12:30\nCollection point: School gate 6"
+      },
+      "seconds": 3.9257455669999217,
+      "initial_reading": {
+        "fields": {
+          "Ward": "12, Area: Park Block 15, Date: 2027-01-12, From: 09:00, Until: 12:30, Collection point: School gate 6",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 12,
+      "expected": {
+        "Ward": "13",
+        "Area": "Nagar Block 16",
+        "Date": "2027-01-13",
+        "From": "10:00",
+        "Until": "13:30",
+        "Collection point": "School gate 1"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "13",
+          "Area": "Nagar Block 16",
+          "Date": "2027-01-13",
+          "From": "10:00",
+          "Until": "13:30",
+          "Collection point": "School gate 1"
+        },
+        "summary": "Nagar Block 16, ward 13. Water supply interruption on 2027-01-13, from 10:00 to 13:30. Collect water at School gate 1.",
+        "raw": "Ward: 13\nArea: Nagar Block 16\nDate: 2027-01-13\nFrom: 10:00\nUntil: 13:30\nCollection point: School gate 1"
+      },
+      "seconds": 3.8345395420001296,
+      "initial_reading": {
+        "fields": {
+          "Ward": "13, Area: Nagar Block 16, Date: 2027-01-13, From: 10:00, Until: 13:30, Collection point: School gate 1",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 13,
+      "expected": {
+        "Ward": "14",
+        "Area": "Colony Block 17",
+        "Date": "2027-01-14",
+        "From": "11:00",
+        "Until": "14:30",
+        "Collection point": "School gate 2"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "14",
+          "Area": "Colony Block 17",
+          "Date": "2027-01-14",
+          "From": "11:00",
+          "Until": "14:30",
+          "Collection point": "School gate 2"
+        },
+        "summary": "Colony Block 17, ward 14. Water supply interruption on 2027-01-14, from 11:00 to 14:30. Collect water at School gate 2.",
+        "raw": "Ward: 14\nArea: Colony Block 17\nDate: 2027-01-14\nFrom: 11:00\nUntil: 14:30\nCollection point: School gate 2"
+      },
+      "seconds": 4.318574803000047,
+      "initial_reading": {
+        "fields": {
+          "Ward": "14, Area: Colony Block 17, Date: 2027-01-14, From: 11:00, Until: 14:30, Collection point: School gate 2",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 14,
+      "expected": {
+        "Ward": "15",
+        "Area": "Park Block 18",
+        "Date": "2027-01-15",
+        "From": "12:00",
+        "Until": "15:30",
+        "Collection point": "School gate 3"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "15",
+          "Area": "Park Block 18",
+          "Date": "2027-01-15",
+          "From": "12:00",
+          "Until": "15:30",
+          "Collection point": "School gate 3"
+        },
+        "summary": "Park Block 18, ward 15. Water supply interruption on 2027-01-15, from 12:00 to 15:30. Collect water at School gate 3.",
+        "raw": "Ward: 15\nArea: Park Block 18\nDate: 2027-01-15\nFrom: 12:00\nUntil: 15:30\nCollection point: School gate 3"
+      },
+      "seconds": 3.8977427160002662,
+      "initial_reading": {
+        "fields": {
+          "Ward": "15, Area: Park Block 18, Date: 2027-01-15, From: 12:00, Until: 15:30, Collection point: School gate 3",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 15,
+      "expected": {
+        "Ward": "16",
+        "Area": "Nagar Block 19",
+        "Date": "2027-01-16",
+        "From": "13:00",
+        "Until": "16:30",
+        "Collection point": "School gate 4"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "16",
+          "Area": "Nagar Block 19",
+          "Date": "2027-01-16",
+          "From": "13:00",
+          "Until": "16:30",
+          "Collection point": "School gate 4"
+        },
+        "summary": "Nagar Block 19, ward 16. Water supply interruption on 2027-01-16, from 13:00 to 16:30. Collect water at School gate 4.",
+        "raw": "Ward: 16\nArea: Nagar Block 19\nDate: 2027-01-16\nFrom: 13:00\nUntil: 16:30\nCollection point: School gate 4"
+      },
+      "seconds": 3.8886741500000426,
+      "initial_reading": {
+        "fields": {
+          "Ward": "16, Area: Nagar Block 19, Date: 2027-01-16, From: 13:00, Until: 16:30, Collection point: School gate 4",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 16,
+      "expected": {
+        "Ward": "17",
+        "Area": "Colony Block 20",
+        "Date": "2027-01-17",
+        "From": "06:00",
+        "Until": "09:30",
+        "Collection point": "School gate 5"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "17",
+          "Area": "Colony Block 20",
+          "Date": "2027-01-17",
+          "From": "06:00",
+          "Until": "09:30",
+          "Collection point": "School gate 5"
+        },
+        "summary": "Colony Block 20, ward 17. Water supply interruption on 2027-01-17, from 06:00 to 09:30. Collect water at School gate 5.",
+        "raw": "Ward: 17\nArea: Colony Block 20\nDate: 2027-01-17\nFrom: 06:00\nUntil: 09:30\nCollection point: School gate 5"
+      },
+      "seconds": 4.132410010000058,
+      "initial_reading": {
+        "fields": {
+          "Ward": "17, Area: Colony Block 20, Date: 2027-01-17, From: 06:00, Until: 09:30, Collection point: School gate 5",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 17,
+      "expected": {
+        "Ward": "18",
+        "Area": "Park Block 21",
+        "Date": "2027-01-18",
+        "From": "07:00",
+        "Until": "10:30",
+        "Collection point": "School gate 6"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "18",
+          "Area": "Park Block 21",
+          "Date": "2027-01-18",
+          "From": "07:00",
+          "Until": "10:30",
+          "Collection point": "School gate 6"
+        },
+        "summary": "Park Block 21, ward 18. Water supply interruption on 2027-01-18, from 07:00 to 10:30. Collect water at School gate 6.",
+        "raw": "Ward: 18\nArea: Park Block 21\nDate: 2027-01-18\nFrom: 07:00\nUntil: 10:30\nCollection point: School gate 6"
+      },
+      "seconds": 4.1482532670002,
+      "initial_reading": {
+        "fields": {
+          "Ward": "18, Area: Park Block 21, Date: 2027-01-18, From: 07:00, Until: 10:30, Collection point: School gate 6",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 18,
+      "expected": {
+        "Ward": "19",
+        "Area": "Nagar Block 22",
+        "Date": "2027-01-19",
+        "From": "08:00",
+        "Until": "11:30",
+        "Collection point": "School gate 1"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "19",
+          "Area": "Nagar Block 22",
+          "Date": "2027-01-19",
+          "From": "08:00",
+          "Until": "11:30",
+          "Collection point": "School gate 1"
+        },
+        "summary": "Nagar Block 22, ward 19. Water supply interruption on 2027-01-19, from 08:00 to 11:30. Collect water at School gate 1.",
+        "raw": "Ward: 19\nArea: Nagar Block 22\nDate: 2027-01-19\nFrom: 08:00\nUntil: 11:30\nCollection point: School gate 1"
+      },
+      "seconds": 3.8423455080001077,
+      "initial_reading": {
+        "fields": {
+          "Ward": "19, Area: Nagar Block 22, Date: 2027-01-19, From: 08:00, Until: 11:30, Collection point: School gate 1",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 19,
+      "expected": {
+        "Ward": "20",
+        "Area": "Colony Block 23",
+        "Date": "2027-01-20",
+        "From": "09:00",
+        "Until": "12:30",
+        "Collection point": "School gate 2"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "20",
+          "Area": "Colony Block 23",
+          "Date": "2027-01-20",
+          "From": "09:00",
+          "Until": "12:30",
+          "Collection point": "School gate 2"
+        },
+        "summary": "Colony Block 23, ward 20. Water supply interruption on 2027-01-20, from 09:00 to 12:30. Collect water at School gate 2.",
+        "raw": "Ward: 20\nArea: Colony Block 23\nDate: 2027-01-20\nFrom: 09:00\nUntil: 12:30\nCollection point: School gate 2"
+      },
+      "seconds": 3.84541809700022,
+      "initial_reading": {
+        "fields": {
+          "Ward": "20, Area: Colony Block 23, Date: 2027-01-20, From: 09:00, Until: 12:30, Collection point: School gate 2",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 20,
+      "expected": {
+        "Ward": "21",
+        "Area": "Park Block 24",
+        "Date": "2027-01-21",
+        "From": "10:00",
+        "Until": "13:30",
+        "Collection point": "School gate 3"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "21",
+          "Area": "Park Block 24",
+          "Date": "2027-01-21",
+          "From": "10:00",
+          "Until": "13:30",
+          "Collection point": "School gate 3"
+        },
+        "summary": "Park Block 24, ward 21. Water supply interruption on 2027-01-21, from 10:00 to 13:30. Collect water at School gate 3.",
+        "raw": "Ward: 21\nArea: Park Block 24\nDate: 2027-01-21\nFrom: 10:00\nUntil: 13:30\nCollection point: School gate 3"
+      },
+      "seconds": 4.368033617000037,
+      "initial_reading": {
+        "fields": {
+          "Ward": "21, Area: Park Block 24, Date: 2027-01-21, From: 10:00, Until: 13:30, Collection point: School gate 3",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 21,
+      "expected": {
+        "Ward": "22",
+        "Area": "Nagar Block 25",
+        "Date": "2027-01-22",
+        "From": "11:00",
+        "Until": "14:30",
+        "Collection point": "School gate 4"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "22",
+          "Area": "Nagar Block 25",
+          "Date": "2027-01-22",
+          "From": "11:00",
+          "Until": "14:30",
+          "Collection point": "School gate 4"
+        },
+        "summary": "Nagar Block 25, ward 22. Water supply interruption on 2027-01-22, from 11:00 to 14:30. Collect water at School gate 4.",
+        "raw": "Ward: 22\nArea: Nagar Block 25\nDate: 2027-01-22\nFrom: 11:00\nUntil: 14:30\nCollection point: School gate 4"
+      },
+      "seconds": 3.921130016999996,
+      "initial_reading": {
+        "fields": {
+          "Ward": "22, Area: Nagar Block 25, Date: 2027-01-22, From: 11:00, Until: 14:30, Collection point: School gate 4",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 22,
+      "expected": {
+        "Ward": "23",
+        "Area": "Colony Block 26",
+        "Date": "2027-01-23",
+        "From": "12:00",
+        "Until": "15:30",
+        "Collection point": "School gate 5"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "23",
+          "Area": "Colony Block 26",
+          "Date": "2027-01-23",
+          "From": "12:00",
+          "Until": "15:30",
+          "Collection point": "School gate 5"
+        },
+        "summary": "Colony Block 26, ward 23. Water supply interruption on 2027-01-23, from 12:00 to 15:30. Collect water at School gate 5.",
+        "raw": "Ward: 23\nArea: Colony Block 26\nDate: 2027-01-23\nFrom: 12:00\nUntil: 15:30\nCollection point: School gate 5"
+      },
+      "seconds": 3.8477524340000855,
+      "initial_reading": {
+        "fields": {
+          "Ward": "23, Area: Colony Block 26, Date: 2027-01-23, From: 12:00, Until: 15:30, Collection point: School gate 5",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 23,
+      "expected": {
+        "Ward": "24",
+        "Area": "Park Block 27",
+        "Date": "2027-01-24",
+        "From": "13:00",
+        "Until": "16:30",
+        "Collection point": "School gate 6"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "24",
+          "Area": "Park Block 27",
+          "Date": "2027-01-24",
+          "From": "13:00",
+          "Until": "16:30",
+          "Collection point": "School gate 6"
+        },
+        "summary": "Park Block 27, ward 24. Water supply interruption on 2027-01-24, from 13:00 to 16:30. Collect water at School gate 6.",
+        "raw": "Ward: 24\nArea: Park Block 27\nDate: 2027-01-24\nFrom: 13:00\nUntil: 16:30\nCollection point: School gate 6"
+      },
+      "seconds": 4.513998204000018,
+      "initial_reading": {
+        "fields": {
+          "Ward": "24, Area: Park Block 27, Date: 2027-01-24, From: 13:00, Until: 16:30, Collection point: School gate 6",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 24,
+      "expected": {
+        "Ward": "25",
+        "Area": "Nagar Block 28",
+        "Date": "2027-01-25",
+        "From": "06:00",
+        "Until": "09:30",
+        "Collection point": "School gate 1"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "25",
+          "Area": "Nagar Block 28",
+          "Date": "2027-01-25",
+          "From": "06:00",
+          "Until": "09:30",
+          "Collection point": "School gate 1"
+        },
+        "summary": "Nagar Block 28, ward 25. Water supply interruption on 2027-01-25, from 06:00 to 09:30. Collect water at School gate 1.",
+        "raw": "Ward: 25\nArea: Nagar Block 28\nDate: 2027-01-25\nFrom: 06:00\nUntil: 09:30\nCollection point: School gate 1"
+      },
+      "seconds": 3.858563683000284,
+      "initial_reading": {
+        "fields": {
+          "Ward": "25, Area: Nagar Block 28, Date: 2027-01-25, From: 06:00, Until: 09:30, Collection point: School gate 1",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 25,
+      "expected": {
+        "Ward": "26",
+        "Area": "Colony Block 29",
+        "Date": "2027-01-26",
+        "From": "07:00",
+        "Until": "10:30",
+        "Collection point": "School gate 2"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "26",
+          "Area": "Colony Block 29",
+          "Date": "2027-01-26",
+          "From": "07:00",
+          "Until": "10:30",
+          "Collection point": "School gate 2"
+        },
+        "summary": "Colony Block 29, ward 26. Water supply interruption on 2027-01-26, from 07:00 to 10:30. Collect water at School gate 2.",
+        "raw": "Ward: 26\nArea: Colony Block 29\nDate: 2027-01-26\nFrom: 07:00\nUntil: 10:30\nCollection point: School gate 2"
+      },
+      "seconds": 3.8650364850000187,
+      "initial_reading": {
+        "fields": {
+          "Ward": "26, Area: Colony Block 29, Date: 2027-01-26, From: 07:00, Until: 10:30, Collection point: School gate 2",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 26,
+      "expected": {
+        "Ward": "27",
+        "Area": "Park Block 30",
+        "Date": "2027-01-27",
+        "From": "08:00",
+        "Until": "11:30",
+        "Collection point": "School gate 3"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "27",
+          "Area": "Park Block 30",
+          "Date": "2027-01-27",
+          "From": "08:00",
+          "Until": "11:30",
+          "Collection point": "School gate 3"
+        },
+        "summary": "Park Block 30, ward 27. Water supply interruption on 2027-01-27, from 08:00 to 11:30. Collect water at School gate 3.",
+        "raw": "Ward: 27\nArea: Park Block 30\nDate: 2027-01-27\nFrom: 08:00\nUntil: 11:30\nCollection point: School gate 3"
+      },
+      "seconds": 4.427631408999787,
+      "initial_reading": {
+        "fields": {
+          "Ward": "27, Area: Park Block 30, Date: 2027-01-27, From: 08:00, Until: 11:30, Collection point: School gate 3",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 27,
+      "expected": {
+        "Ward": "28",
+        "Area": "Nagar Block 31",
+        "Date": "2027-01-28",
+        "From": "09:00",
+        "Until": "12:30",
+        "Collection point": "School gate 4"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "28",
+          "Area": "Nagar Block 31",
+          "Date": "2027-01-28",
+          "From": "09:00",
+          "Until": "12:30",
+          "Collection point": "School gate 4"
+        },
+        "summary": "Nagar Block 31, ward 28. Water supply interruption on 2027-01-28, from 09:00 to 12:30. Collect water at School gate 4.",
+        "raw": "Ward: 28\nArea: Nagar Block 31\nDate: 2027-01-28\nFrom: 09:00\nUntil: 12:30\nCollection point: School gate 4"
+      },
+      "seconds": 3.914608434999991,
+      "initial_reading": {
+        "fields": {
+          "Ward": "28, Area: Nagar Block 31, Date: 2027-01-28, From: 09:00, Until: 12:30, Collection point: School gate 4",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 28,
+      "expected": {
+        "Ward": "29",
+        "Area": "Colony Block 32",
+        "Date": "2027-01-29",
+        "From": "10:00",
+        "Until": "13:30",
+        "Collection point": "School gate 5"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "29",
+          "Area": "Colony Block 32",
+          "Date": "2027-01-29",
+          "From": "10:00",
+          "Until": "13:30",
+          "Collection point": "School gate 5"
+        },
+        "summary": "Colony Block 32, ward 29. Water supply interruption on 2027-01-29, from 10:00 to 13:30. Collect water at School gate 5.",
+        "raw": "Ward: 29\nArea: Colony Block 32\nDate: 2027-01-29\nFrom: 10:00\nUntil: 13:30\nCollection point: School gate 5"
+      },
+      "seconds": 3.8845714219996808,
+      "initial_reading": {
+        "fields": {
+          "Ward": "29, Area: Colony Block 32, Date: 2027-01-29, From: 10:00, Until: 13:30, Collection point: School gate 5",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    },
+    {
+      "index": 29,
+      "expected": {
+        "Ward": "30",
+        "Area": "Park Block 33",
+        "Date": "2027-01-30",
+        "From": "11:00",
+        "Until": "14:30",
+        "Collection point": "School gate 6"
+      },
+      "prediction": {
+        "fields": {
+          "Ward": "30",
+          "Area": "Park Block 33",
+          "Date": "2027-01-30",
+          "From": "11:00",
+          "Until": "14:30",
+          "Collection point": "School gate 6"
+        },
+        "summary": "Park Block 33, ward 30. Water supply interruption on 2027-01-30, from 11:00 to 14:30. Collect water at School gate 6.",
+        "raw": "Ward: 30\nArea: Park Block 33\nDate: 2027-01-30\nFrom: 11:00\nUntil: 14:30\nCollection point: School gate 6"
+      },
+      "seconds": 4.178667335999762,
+      "initial_reading": {
+        "fields": {
+          "Ward": "30, Area: Park Block 33, Date: 2027-01-30, From: 11:00, Until: 14:30, Collection point: School gate 6",
+          "Area": null,
+          "Date": null,
+          "From": null,
+          "Until": null,
+          "Collection point": null
+        },
+        "summary": "Check the original notice. Information is incomplete or inconsistent."
+      }
+    }
+  ],
+  "gpu": "Tesla T4",
+  "bits": 4,
+  "original_metrics": {
+    "pages": 30,
+    "pages_per_minute": 14.800303327773223,
+    "mean_seconds": 4.053970967433361,
+    "exact_by_field": {
+      "Ward": 0.0,
+      "Area": 0.0,
+      "Date": 0.0,
+      "From": 0.0,
+      "Until": 0.0,
+      "Collection point": 0.0
+    },
+    "USD_per_1000_pages": 0.0
+  }
+}

@@ -28,3 +28,13 @@ The evaluation runner uses the Hugging Face Transformers interface directly. Dow
     python live.py patram 8 4
 
 The first number selects quantization. Each remaining argument selects an evaluation. The quick CORD run takes the first six test rows before filtering, unlike the separate 20-row public_eval.py command. Set USD_PER_HOUR=0 only for the out-of-pocket cost of a free runtime. The metric excludes model loading and is not a commercial price estimate.
+
+## Results and interactive demonstrations
+
+Open a replay in Colab and run its cell on CPU. Each notebook uses recorded predictions. No token is needed for replay.
+
+- [PageTrail](https://colab.research.google.com/github/ankit-parekh-io/patram-field-desk/blob/main/PageTrail.ipynb) found 12/12 page and date pairs against 8/12 with Tesseract. The six-row CORD-v2 transfer probe returned 6/6 versus 3/6 source pages.
+- [PaiseProof](https://colab.research.google.com/github/ankit-parekh-io/patram-field-desk/blob/main/PaiseProof.ipynb) accepted nine correct totals with zero silent errors, compared with 12 accepted and three wrong using a single pass. Both matched all six CORD-v2 totals by digits.
+- [JalNotice](https://colab.research.google.com/github/ankit-parekh-io/patram-field-desk/blob/main/JalNotice.ipynb) initially returned zero exact fields because Patram gave one comma-separated line. The first captured field preserved the remaining labels and values. The revised parser splits only before known labels. It scored 180/180 on both saved sets. These are development results. Each track4 JSON includes the initial readings and measurements. Reproduce the rescore by passing the saved initial_reading fields to ticket as in rescore.py. The reported free Colab cost is zero marginal spend. Timing excludes model loading and offline rescoring. The T4 processed 14.80 pages/min at four bits and 8.96 at eight bits.
+
+All three tools share the same reader. The language decoder is quantized and the vision encoder and adapter use floating point. No weights or user credentials are included.
