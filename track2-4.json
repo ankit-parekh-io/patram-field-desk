@@ -1,0 +1,228 @@
+{
+  "metrics": {
+    "pages": 12,
+    "pages_per_minute": 13.394107764352587,
+    "mean_seconds": 4.479581697833244,
+    "top1_cited_exact": 1.0
+  },
+  "records": [
+    {
+      "index": 0,
+      "expected": {
+        "query": "S2100 last date",
+        "value": "2027-02-01"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2100\nScheme: Technical training\nDistrict: Zone 1\nLast date: 2027-02-01\nDesk: Room 12\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.342799046999971,
+      "top": [
+        {
+          "page": "0",
+          "line": 4,
+          "answer": "Circular S2100 | Scheme: Technical training | District: Zone 1 | Last date: 2027-02-01 | Desk: Room 12",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 1,
+      "expected": {
+        "query": "S2101 last date",
+        "value": "2027-02-12"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2101\nScheme: Technical training\nDistrict: Zone 2\nLast date: 2027-02-12\nDesk: Room 13\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 5.144939962999615,
+      "top": [
+        {
+          "page": "1",
+          "line": 4,
+          "answer": "Circular S2101 | Scheme: Technical training | District: Zone 2 | Last date: 2027-02-12 | Desk: Room 13",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 2,
+      "expected": {
+        "query": "S2102 last date",
+        "value": "2027-02-23"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2102\nScheme: Technical training\nDistrict: Zone 3\nLast date: 2027-02-23\nDesk: Room 14\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.187249810000139,
+      "top": [
+        {
+          "page": "2",
+          "line": 4,
+          "answer": "Circular S2102 | Scheme: Technical training | District: Zone 3 | Last date: 2027-02-23 | Desk: Room 14",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 3,
+      "expected": {
+        "query": "S2103 last date",
+        "value": "2027-02-07"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2103\nScheme: Technical training\nDistrict: Zone 4\nLast date: 2027-02-07\nDesk: Room 15\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.624325876999592,
+      "top": [
+        {
+          "page": "3",
+          "line": 4,
+          "answer": "Circular S2103 | Scheme: Technical training | District: Zone 4 | Last date: 2027-02-07 | Desk: Room 15",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 4,
+      "expected": {
+        "query": "S2104 last date",
+        "value": "2027-02-18"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2104\nScheme: Technical training\nDistrict: Zone 1\nLast date: 2027-02-18\nDesk: Room 16\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.36482566199993,
+      "top": [
+        {
+          "page": "4",
+          "line": 4,
+          "answer": "Circular S2104 | Scheme: Technical training | District: Zone 1 | Last date: 2027-02-18 | Desk: Room 16",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 5,
+      "expected": {
+        "query": "S2105 last date",
+        "value": "2027-02-02"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2105\nScheme: Technical training\nDistrict: Zone 2\nLast date: 2027-02-02\nDesk: Room 17\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.273427341000115,
+      "top": [
+        {
+          "page": "5",
+          "line": 4,
+          "answer": "Circular S2105 | Scheme: Technical training | District: Zone 2 | Last date: 2027-02-02 | Desk: Room 17",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 6,
+      "expected": {
+        "query": "S2106 last date",
+        "value": "2027-02-13"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2106\nScheme: Technical training\nDistrict: Zone 3\nLast date: 2027-02-13\nDesk: Room 18\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.632984712000052,
+      "top": [
+        {
+          "page": "6",
+          "line": 4,
+          "answer": "Circular S2106 | Scheme: Technical training | District: Zone 3 | Last date: 2027-02-13 | Desk: Room 18",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 7,
+      "expected": {
+        "query": "S2107 last date",
+        "value": "2027-02-24"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2107\nScheme: Technical training\nDistrict: Zone 4\nLast date: 2027-02-24\nDesk: Room 19\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.321169729999838,
+      "top": [
+        {
+          "page": "7",
+          "line": 4,
+          "answer": "Circular S2107 | Scheme: Technical training | District: Zone 4 | Last date: 2027-02-24 | Desk: Room 19",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 8,
+      "expected": {
+        "query": "S2108 last date",
+        "value": "2027-02-08"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2108\nScheme: Technical training\nDistrict: Zone 1\nLast date: 2027-02-08\nDesk: Room 20\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.251365523000004,
+      "top": [
+        {
+          "page": "8",
+          "line": 4,
+          "answer": "Circular S2108 | Scheme: Technical training | District: Zone 1 | Last date: 2027-02-08 | Desk: Room 20",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 9,
+      "expected": {
+        "query": "S2109 last date",
+        "value": "2027-02-19"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2109\nScheme: Technical training\nDistrict: Zone 2\nLast date: 2027-02-19\nDesk: Room 21\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.7077507099998,
+      "top": [
+        {
+          "page": "9",
+          "line": 4,
+          "answer": "Circular S2109 | Scheme: Technical training | District: Zone 2 | Last date: 2027-02-19 | Desk: Room 21",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 10,
+      "expected": {
+        "query": "S2110 last date",
+        "value": "2027-02-03"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2110\nScheme: Technical training\nDistrict: Zone 3\nLast date: 2027-02-03\nDesk: Room 22\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.406341742999757,
+      "top": [
+        {
+          "page": "10",
+          "line": 4,
+          "answer": "Circular S2110 | Scheme: Technical training | District: Zone 3 | Last date: 2027-02-03 | Desk: Room 22",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    },
+    {
+      "index": 11,
+      "expected": {
+        "query": "S2111 last date",
+        "value": "2027-02-14"
+      },
+      "prediction": "DISTRICT SCHOLARSHIP OFFICE\nCircular S2111\nScheme: Technical training\nDistrict: Zone 4\nLast date: 2027-02-14\nDesk: Room 23\nSYNTHETIC SAMPLE / NO REAL EVENT",
+      "seconds": 4.497800256000119,
+      "top": [
+        {
+          "page": "11",
+          "line": 4,
+          "answer": "Circular S2111 | Scheme: Technical training | District: Zone 4 | Last date: 2027-02-14 | Desk: Room 23",
+          "score": 9.434
+        }
+      ],
+      "correct": true
+    }
+  ],
+  "gpu": "Tesla T4",
+  "bits": 4
+}

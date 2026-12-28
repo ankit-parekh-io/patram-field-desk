@@ -1,0 +1,236 @@
+{
+  "metrics": {
+    "pages": 15,
+    "pages_per_minute": 17.697399210221874,
+    "mean_seconds": 3.390328674133343,
+    "direct": {
+      "coverage": 0.8,
+      "accepted_accuracy": 0.75,
+      "silent_errors": 3
+    },
+    "agreement": {
+      "coverage": 0.6,
+      "accepted_accuracy": 1.0,
+      "silent_errors": 0
+    },
+    "routes": {
+      "accept": 9,
+      "review": 3,
+      "abstain": 3
+    }
+  },
+  "records": [
+    {
+      "index": 0,
+      "expected": 90000,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 90000,
+        "readings": [
+          "900.00",
+          "900.00"
+        ]
+      },
+      "seconds": 10.961019354999735
+    },
+    {
+      "index": 1,
+      "expected": 93100,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 93100,
+        "readings": [
+          "931.00",
+          "931.00"
+        ]
+      },
+      "seconds": 2.647710420000294
+    },
+    {
+      "index": 2,
+      "expected": 96200,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 96200,
+        "readings": [
+          "962.00",
+          "962.00"
+        ]
+      },
+      "seconds": 2.8303247779999765
+    },
+    {
+      "index": 3,
+      "expected": 99300,
+      "prediction": {
+        "status": "review",
+        "reason": "Readings differ or one is missing",
+        "answer": null,
+        "readings": [
+          "100.00",
+          "993.00"
+        ]
+      },
+      "seconds": 2.8127195370002482
+    },
+    {
+      "index": 4,
+      "expected": null,
+      "prediction": {
+        "status": "abstain",
+        "reason": "Neither reading is a valid amount",
+        "answer": null,
+        "readings": [
+          "MISSING",
+          "null"
+        ]
+      },
+      "seconds": 2.531612745000075
+    },
+    {
+      "index": 5,
+      "expected": 105500,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 105500,
+        "readings": [
+          "1055.00",
+          "1055.00"
+        ]
+      },
+      "seconds": 2.81520751700009
+    },
+    {
+      "index": 6,
+      "expected": 108600,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 108600,
+        "readings": [
+          "1086.00",
+          "1086.00"
+        ]
+      },
+      "seconds": 2.860003753000001
+    },
+    {
+      "index": 7,
+      "expected": 111700,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 111700,
+        "readings": [
+          "1117.00",
+          "1117.00"
+        ]
+      },
+      "seconds": 2.9984051430001273
+    },
+    {
+      "index": 8,
+      "expected": 114800,
+      "prediction": {
+        "status": "review",
+        "reason": "Readings differ or one is missing",
+        "answer": null,
+        "readings": [
+          "100.00",
+          "1148.00"
+        ]
+      },
+      "seconds": 2.8351129980001133
+    },
+    {
+      "index": 9,
+      "expected": null,
+      "prediction": {
+        "status": "abstain",
+        "reason": "Neither reading is a valid amount",
+        "answer": null,
+        "readings": [
+          "MISSING",
+          "null"
+        ]
+      },
+      "seconds": 2.5908113169998614
+    },
+    {
+      "index": 10,
+      "expected": 121000,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 121000,
+        "readings": [
+          "1210.00",
+          "1210.00"
+        ]
+      },
+      "seconds": 3.3284397899997202
+    },
+    {
+      "index": 11,
+      "expected": 124100,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 124100,
+        "readings": [
+          "1241.00",
+          "1241.00"
+        ]
+      },
+      "seconds": 2.987537934000102
+    },
+    {
+      "index": 12,
+      "expected": 127200,
+      "prediction": {
+        "status": "accept",
+        "reason": "Two readings agree in paise",
+        "answer": 127200,
+        "readings": [
+          "1272.00",
+          "1272.00"
+        ]
+      },
+      "seconds": 3.077552435999678
+    },
+    {
+      "index": 13,
+      "expected": 130300,
+      "prediction": {
+        "status": "review",
+        "reason": "Readings differ or one is missing",
+        "answer": null,
+        "readings": [
+          "100.00",
+          "1303.00"
+        ]
+      },
+      "seconds": 2.902521987
+    },
+    {
+      "index": 14,
+      "expected": null,
+      "prediction": {
+        "status": "abstain",
+        "reason": "Neither reading is a valid amount",
+        "answer": null,
+        "readings": [
+          "MISSING",
+          "null"
+        ]
+      },
+      "seconds": 2.675950402000126
+    }
+  ],
+  "gpu": "Tesla T4",
+  "bits": 4
+}
