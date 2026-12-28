@@ -1,0 +1,86 @@
+{
+  "dataset": "NAVER CLOVA CORD-v2, CC BY 4.0",
+  "tested": 6,
+  "metrics": {
+    "patram": {
+      "top1": 1.0,
+      "top1_and_total_present": 1.0
+    },
+    "ocr": {
+      "top1": 0.5,
+      "top1_and_total_present": 0.3333333333333333
+    },
+    "first": {
+      "coverage": 1.0,
+      "accepted_digit_accuracy": 1.0,
+      "wrong": 0
+    },
+    "both": {
+      "coverage": 1.0,
+      "accepted_digit_accuracy": 1.0,
+      "wrong": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "0",
+      "total": "60.000",
+      "a": "{\"answer\": \"<illegible_partial>60.000</illegible_partial>\"}",
+      "b": "60.000",
+      "patram_hit": true,
+      "patram_answer": true,
+      "ocr_hit": true,
+      "ocr_answer": true
+    },
+    {
+      "id": "1",
+      "total": "91000",
+      "a": "91000",
+      "b": "91000",
+      "patram_hit": true,
+      "patram_answer": true,
+      "ocr_hit": false,
+      "ocr_answer": false
+    },
+    {
+      "id": "2",
+      "total": "28,000",
+      "a": "\"28,000\"",
+      "b": "28.000",
+      "patram_hit": true,
+      "patram_answer": true,
+      "ocr_hit": false,
+      "ocr_answer": false
+    },
+    {
+      "id": "3",
+      "total": "11,000",
+      "a": "\"11,000\"",
+      "b": "11000",
+      "patram_hit": true,
+      "patram_answer": true,
+      "ocr_hit": true,
+      "ocr_answer": true
+    },
+    {
+      "id": "4",
+      "total": "174,600",
+      "a": "174,600",
+      "b": "174,600",
+      "patram_hit": true,
+      "patram_answer": true,
+      "ocr_hit": false,
+      "ocr_answer": false
+    },
+    {
+      "id": "5",
+      "total": "31.000",
+      "a": "\"31.000\"",
+      "b": "31.000",
+      "patram_hit": true,
+      "patram_answer": true,
+      "ocr_hit": true,
+      "ocr_answer": false
+    }
+  ]
+}
